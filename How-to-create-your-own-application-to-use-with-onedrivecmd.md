@@ -1,3 +1,5 @@
+**WARNING: For Office 365 users: An Admin MUST EXIST in order to get authorization code!**
+
 Since Microsoft's documentations are just...... not made for human beings, you probably want to follow this instruction.
 
 
